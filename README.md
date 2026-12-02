@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/kazunokoinobori/makefun-penguin-1202/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/kazunokoinobori/makefun-penguin-1202/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
-A one-line pitch selling ice to a penguin on pure social proof: every other penguin already bought one.
+A sales pitch aimed at the last dry beak on the floe: every other penguin already bought in.
 
 ## Run it
 
